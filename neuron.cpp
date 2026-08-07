@@ -3,3 +3,11 @@
 //
 
 #include "neuron.h"
+
+Neuron::Neuron(int numInputs) {
+
+}
+
+double Neuron::forward(const std::vector<double>& inputs) {
+
+}
