@@ -4,4 +4,8 @@ project(neural_network)
 set(CMAKE_CXX_STANDARD 23)
 
 add_executable(neural_network main.cpp
+        neuron.cpp
+        neuron.h
+        layer.cpp
+        layer.h
 )
